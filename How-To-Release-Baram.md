@@ -13,3 +13,5 @@
 
 5. Check `0.3.0` has been uploaded successfully on [Baram History page on PyPI](https://pypi.org/project/baram/#history).
 ![image](https://user-images.githubusercontent.com/3079144/227667267-35c6d7a3-ceaf-45f1-8bf6-ce19be46f722.png)
+
+6. you can pull new version from PyPI after (about) 1 hour.
